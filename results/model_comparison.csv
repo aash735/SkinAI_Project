@@ -1,0 +1,4 @@
+Model,Accuracy,Weighted_F1,Macro_F1
+CNN,77.24,0.74,0.42
+ResNet50,86.75,0.86,0.68
+EfficientNet,85.41,0.85,0.64
